@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# 第三方 Npcap SDK 保持原样，避免改写 Windows 工程文件
+src-tauri/npcap-sdk/** -text
+
+*.pcap binary
+*.pcapng binary
+*.png binary
+*.ico binary
+*.icns binary
+*.gif binary
+*.jpg binary

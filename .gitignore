@@ -1,0 +1,30 @@
+# ── Node / 前端构建产物 ──
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# ── Rust / Tauri 构建产物 ──
+src-tauri/target/
+src-tauri/gen/
+
+# ── 运行时数据与本地配置（不要提交） ──
+*.db
+*.db-journal
+deeppacket-config.json
+deeppacket-demo.pcap
+.env
+.env.*
+*.key
+*.pem
+
+# ── IDE / 系统文件 ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.user
+
+# ── 本地工具数据 ──
+.codebuddy/

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nicolas-weng/tauri-docs/refs/heads/main/src/tauri.conf.schema.json",
+  "productName": "DeepPacket AI",
+  "version": "1.0.0",
+  "identifier": "com.deeppacket.win",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "DeepPacket AI — 智能抓包分析",
+        "width": 1400,
+        "height": 900,
+        "minWidth": 1000,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.png"
+    ],
+    "windows": {
+      "wix": {
+        "language": "zh-CN"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

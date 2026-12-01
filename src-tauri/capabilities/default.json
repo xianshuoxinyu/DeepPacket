@@ -1,0 +1,13 @@
+{
+  "identifier": "default",
+  "description": "DeepPacket AI 默认权限",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "shell:allow-open",
+    "core:event:allow-emit",
+    "core:event:allow-listen",
+    "dialog:allow-open",
+    "dialog:allow-save"
+  ]
+}

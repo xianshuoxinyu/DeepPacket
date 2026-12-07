@@ -10,7 +10,7 @@
 
 DeepPacket AI 是一个面向 Windows 的 AI 抓包分析工作台。后端用 Rust + Npcap 直接抓包，前端用 Vue 3 做 5 万级列表的虚拟滚动，AI 侧把结构化流量特征交给大模型，输出带证据、风险评分和 MITRE ATT&CK 编号的分析报告。
 
-> 当前版本为 **v1.0.0**。这是一个个人项目，功能开发已停止，保留源码作为完整实现参考。实时抓包仍为采样推送，未实现的深度分析见 [Roadmap](#roadmap) 与 [已知限制](#已知限制)。
+> 当前版本为 **v1.0.0**，作者 **zl**。这是一个个人项目，功能开发已停止，保留源码作为完整实现参考。实时抓包仍为采样推送，未实现的深度分析见 [Roadmap](#roadmap) 与 [已知限制](#已知限制)。
 
 ---
 
@@ -163,7 +163,7 @@ flowchart LR
 **目录结构**
 
 ```
-deeppacket-win/
+DeepPacket/
 ├─ src/                          # Vue 3 前端
 │  ├─ App.vue                    # 布局、抓包控制、会话、导出
 │  ├─ main.ts
@@ -285,8 +285,8 @@ Test-Path C:\Windows\System32\wpcap.dll
 ### 3. 获取代码并运行
 
 ```powershell
-git clone https://github.com/<your-name>/deeppacket-win.git
-cd deeppacket-win
+git clone https://github.com/xianshuoxinyu/DeepPacket.git
+cd DeepPacket
 
 npm install
 npm run tauri dev

@@ -2,7 +2,7 @@
 name = "deeppacket-win"
 version = "1.0.0"
 description = "DeepPacket AI - Windows 智能抓包分析工具"
-authors = ["DeepPacket"]
+authors = ["zl"]
 edition = "2021"
 
 [lib]
